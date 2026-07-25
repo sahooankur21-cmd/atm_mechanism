@@ -20,7 +20,6 @@ int main()
         if(data==4)
         {
             printf("🙏 THANK YOU FOR CHOOSING US 🙏");
-            break;
         }
         else if (data == 1)
         {
@@ -59,6 +58,9 @@ int main()
                            printf("PLEASE CHOOSE A CORRECT AMOUNT");
                         }
 					}
+					else{
+						printf("INVALID PIN.TRANSACTION DENIED");
+					}
 					break;
                 }
                 case 3:
@@ -80,13 +82,17 @@ int main()
                         {
                            printf("INSUFFICIENT BALANCE");
                         }
-                    break;
+                    }
+                    else{
+                    	printf("INVALID PIN.TRANSACTION DENIED");
+					}
+					break;
                 }
                 default:
                 	{
-                		printf("PLEASE ENTER A VALID NUMBER BETWEEN 1 TO 3");
+                		printf("PLEASE ENTER A VALID NUMBER BETWEEN 1 TO 4");
 					}
-                }
+                
 			}
 		}
     
