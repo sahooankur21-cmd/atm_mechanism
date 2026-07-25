@@ -4,13 +4,13 @@ int main()
     int atm_pin = 1411, pin, data;
     double balance = 1000, deposit, withdraw, new_balance;
 
-    printf("===PRIVATE BANK===\n\n\n\n ");
+    printf("===PRIVATE BANK===\n\n");
     printf("ATM TRANSACTION RECORD\n ");
     printf("======WELCOME======");
 
     while (1)
     {
-        printf("\n\n\n\n1. PRESS 1 TO CHECK BALANCE\n");
+        printf("\n\n1. PRESS 1 TO CHECK BALANCE\n");
         printf("2. PRESS 2 TO DEPOSIT AMOUNT\n");
         printf("3. PRESS 3 TO WITHDRAW AMOUNT\n");
         printf("4. PRESS 4 FOR EXIT\n");
